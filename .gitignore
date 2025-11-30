@@ -1,0 +1,12 @@
+# Python venv
+pipeline/.venv/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Node modules
+ui/node_modules/
+
+# Build artifacts
+ui/dist/
