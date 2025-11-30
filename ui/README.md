@@ -53,9 +53,7 @@ If the port is already in use on your system, Vite may choose a different port. 
 
 After running `npm run dev` and opening the  URL in your browser, the interface should resemble the screenshot below:
 
-```markdown
 ![DFR BUST Mock Interface](./screenshots/dfr-bust-ui.png)
-```
 
 ## 4. Building the Project (Optional)
 
